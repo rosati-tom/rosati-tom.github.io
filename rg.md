@@ -27,22 +27,22 @@ It takes place on Fridays 10-12.
 
 **Term 2:**
 
-> 15/1: Zheng - The renormalisation group map II (Section 5.2).
+> 15/1 (408): Zheng - The renormalisation group map II (Section 5.2).
 
-> 22/1: Yifan - The renormalisation group map III (Section 5.3).
+> 22/1 (408): Yifan - The renormalisation group map III (Section 5.3).
 
-> 29/1: TBA.
+> 29/1 (408): TBA.
 
-> 5/2: TBA.
+> 5/2 (408): TBA.
 
-> 12/2: TBA.
+> 12/2 (6M42): TBA.
 
-> 19/2: TBA.
+> 19/2 (747): TBA.
 
-> 26/2: TBA.
+> 26/2 (408): TBA.
 
-> 5/3: TBA.
+> 5/3 (408): TBA.
 
-> 12/3: TBA.
+> 12/3 (6M42): TBA.
 
-> 19/3: TBA.
+> 19/3 (6M42): TBA.
