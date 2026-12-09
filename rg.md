@@ -15,7 +15,7 @@ It takes place on Fridays 10-12.
 
 **Term 1:**
 
-> 6/11 (6M42): Introduction: mean field.
+> 6/11 (6M42): Benoit - Introduction.
 
 > 13/11 (6M42): Luca - Mean field (Section 1.4).
 
@@ -23,8 +23,26 @@ It takes place on Fridays 10-12.
 
 > 27/11 (408): Marco - Hierarchical model (Chapter 4).
 
-> 4/12 (408): The renormalisation group map I (Section 5.1).
+> 4/12 (408): Tommaso - The renormalisation group map I (Section 5.1).
 
-> 11/12: Zheng - The renormalisation group map II (Section 5.2).
+**Term 2:**
 
-> 18/12 (408): Yifan - The renormalisation group map III (Section 5.3).
+> 15/1: Zheng - The renormalisation group map II (Section 5.2).
+
+> 22/1: Yifan - The renormalisation group map III (Section 5.3).
+
+> 29/1: TBA.
+
+> 5/2: TBA.
+
+> 12/2: TBA.
+
+> 19/2: TBA.
+
+> 26/2: TBA.
+
+> 5/3: TBA.
+
+> 12/3: TBA.
+
+> 19/3: TBA.
